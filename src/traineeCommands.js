@@ -10,7 +10,7 @@ const formatTrainee = ({ id, firstName, lastName }) =>
   `${id} ${firstName} ${lastName}`;
 
 /** Finds a trainee by the ID the user typed, or throws the spec's error. */
-function findTrainee(trainees, rawId) {
+export function findTrainee(trainees, rawId) {
   const id = parseId(rawId);
   const trainee = trainees.find((t) => t.id === id);
   if (!trainee) throw new Error(`Trainee with ID ${rawId} does not exist`);
